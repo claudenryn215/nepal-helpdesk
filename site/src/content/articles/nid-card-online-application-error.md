@@ -1,8 +1,8 @@
 ---
 title: NID Online Application Error — How to Fix Common Failures (2026)
 description: National ID (NID) online application failing? Fix photo and signature upload errors, browser issues, payment errors and 'already registered' problems.
-publishedAt: '2026-12-06T05:43:00.693Z'
-lastVerified: '2026-12-06T05:43:00.693Z'
+publishedAt: '2026-12-06T23:55:40.243Z'
+lastVerified: '2026-12-06T23:55:40.243Z'
 confidence: kb
 niche: e-gov
 keywords:
