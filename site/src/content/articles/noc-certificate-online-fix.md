@@ -1,8 +1,8 @@
 ---
 title: NOC (No Objection Certificate) Online Application Errors — Fixes (2026)
 description: 'Fix problems applying for NOC online for education or employment: verification errors, document upload issues, payment failures, and status tracking.'
-publishedAt: '2026-12-09T19:57:21.013Z'
-lastVerified: '2026-12-09T19:57:21.013Z'
+publishedAt: '2026-12-10T12:52:18.827Z'
+lastVerified: '2026-12-10T12:52:18.827Z'
 confidence: kb
 niche: e-gov
 keywords:
