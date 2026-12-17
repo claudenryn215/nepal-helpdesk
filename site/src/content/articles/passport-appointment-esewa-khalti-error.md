@@ -1,8 +1,8 @@
 ---
 title: Passport Appointment Payment Error (eSewa/Khalti) — Fixes (2026)
 description: DoIA passport portal payment failing with eSewa or Khalti? Fix token expiry, card issues, browser errors, and complete your passport appointment payment.
-publishedAt: '2026-12-17T12:21:23.776Z'
-lastVerified: '2026-12-17T12:21:23.776Z'
+publishedAt: '2026-12-17T21:48:00.093Z'
+lastVerified: '2026-12-17T21:48:00.093Z'
 confidence: kb
 niche: e-gov
 keywords:
@@ -31,7 +31,7 @@ summary:
 sources:
 - https://www.nepalpassport.gov.np
 - https://www.doia.gov.np
-related: [nid-card-online-application-error]
+related: []
 trendingScore: 50.0
 ---
 
