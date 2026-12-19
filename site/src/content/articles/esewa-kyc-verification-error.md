@@ -1,8 +1,8 @@
 ---
 title: eSewa KYC Verification Not Completing — Fixes (2026)
 description: eSewa KYC stuck on 'under review' or failing? Fix document upload issues, photo selfie mismatches, and how long eSewa KYC takes to approve.
-publishedAt: '2026-12-19T11:29:46.074Z'
-lastVerified: '2026-12-19T11:29:46.074Z'
+publishedAt: '2026-12-19T16:31:37.599Z'
+lastVerified: '2026-12-19T16:31:37.599Z'
 confidence: kb
 niche: fintech
 keywords:
