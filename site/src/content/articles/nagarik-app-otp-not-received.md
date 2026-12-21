@@ -1,8 +1,8 @@
 ---
 title: Nagarik App OTP Not Received — 6 Verified Fixes (2026)
 description: Nagarik App not sending OTP? Fix SIM issues, app cache, server errors, and what to do when the Nagarik App shows 'service unavailable'.
-publishedAt: '2026-12-20T21:05:27.207Z'
-lastVerified: '2026-12-20T21:05:27.207Z'
+publishedAt: '2026-12-21T03:53:45.838Z'
+lastVerified: '2026-12-21T03:53:45.838Z'
 confidence: kb
 niche: e-gov
 keywords:
@@ -30,7 +30,7 @@ summary:
 sources:
 - https://nagarikapp.gov.np
 - https://www.nid.gov.np
-related: []
+related: [nid-card-online-application-error]
 trendingScore: 50.0
 ---
 
