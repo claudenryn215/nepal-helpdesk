@@ -1,8 +1,8 @@
 ---
 title: Passport Appointment Payment Error (eSewa/Khalti) — Fixes (2026)
 description: DoIA passport portal payment failing with eSewa or Khalti? Fix token expiry, card issues, browser errors, and complete your passport appointment payment.
-publishedAt: '2026-12-19T03:48:02.158Z'
-lastVerified: '2026-12-19T03:48:02.158Z'
+publishedAt: '2026-12-22T00:02:59.444Z'
+lastVerified: '2026-12-22T00:02:59.444Z'
 confidence: kb
 niche: e-gov
 keywords:
@@ -31,7 +31,7 @@ summary:
 sources:
 - https://www.nepalpassport.gov.np
 - https://www.doia.gov.np
-related: []
+related: [nagarik-app-otp-not-received]
 trendingScore: 50.0
 ---
 
