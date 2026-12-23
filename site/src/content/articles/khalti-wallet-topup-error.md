@@ -1,6 +1,10 @@
 ---
 title: Khalti Top-Up or Payment Failing — Step-by-Step Fixes (2026)
 description: Khalti wallet top-up not working? Fix bank connect errors, card declines, KYC limits, merchant payment failures, and the 02-5970017 support process.
+publishedAt: '2026-12-23T04:43:53.199Z'
+lastVerified: '2026-12-23T04:43:53.199Z'
+confidence: kb
+niche: fintech
 keywords:
 - khalti top up not working
 - khalti payment failed
@@ -12,10 +16,6 @@ tags:
 - wallet
 - payment
 - topup
-niche: fintech
-sources:
-- https://khalti.com/help
-- https://khalti.com
 summary:
 - problem: Bank connect top-up fails
   cause: Bank server or session issue
@@ -26,11 +26,11 @@ summary:
 - problem: Merchant payment error
   cause: Merchant integration issue
   fix: Wait, retry once; if repeated, pay via another wallet
-publishedAt: '2026-07-30T13:54:01.000Z'
-lastVerified: '2026-08-06T13:54:01.000Z'
-confidence: kb
-related: [esewa-kyc-verification-error, free-com-np-domain-registration]
-trendingScore: 60.0
+sources:
+- https://khalti.com/help
+- https://khalti.com
+related: []
+trendingScore: 50.0
 ---
 
 ## Quick Answers
