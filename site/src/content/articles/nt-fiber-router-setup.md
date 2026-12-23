@@ -1,8 +1,8 @@
 ---
 title: NT Fiber (Nepal Telecom) Router Setup — Step-by-Step Guide (2026)
 description: 'Setup and fix Nepal Telecom NT Fiber: connect ONU, configure PPPoE username and password, enable WiFi, and fix IPTV not working issues.'
-publishedAt: '2026-12-02T14:54:10.001Z'
-lastVerified: '2026-12-02T14:54:10.001Z'
+publishedAt: '2026-12-23T22:34:44.375Z'
+lastVerified: '2026-12-23T22:34:44.375Z'
 confidence: kb
 niche: isp
 keywords:
@@ -31,7 +31,7 @@ summary:
 sources:
 - https://www.ntc.net.np/fiber
 - https://www.ntc.net.np
-related: []
+related: [worldlink-router-no-internet]
 trendingScore: 50.0
 ---
 
