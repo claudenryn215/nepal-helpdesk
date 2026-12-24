@@ -1,8 +1,8 @@
 ---
 title: Khalti Top-Up or Payment Failing — Step-by-Step Fixes (2026)
 description: Khalti wallet top-up not working? Fix bank connect errors, card declines, KYC limits, merchant payment failures, and the 02-5970017 support process.
-publishedAt: '2026-12-24T04:49:17.353Z'
-lastVerified: '2026-12-24T04:49:17.353Z'
+publishedAt: '2026-12-24T22:30:32.344Z'
+lastVerified: '2026-12-24T22:30:32.344Z'
 confidence: kb
 niche: fintech
 keywords:
