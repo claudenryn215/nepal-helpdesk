@@ -1,6 +1,10 @@
 ---
 title: eSewa / Khalti Payment Gateway Integration for Small Businesses (2026)
 description: 'Integrate eSewa or Khalti payment gateway for your Nepal business: requirements, KYC documents, webhook setup, testing, and going live — without a developer.'
+publishedAt: '2026-12-26T21:24:10.703Z'
+lastVerified: '2026-12-26T21:24:10.703Z'
+confidence: kb
+niche: fintech
 keywords:
 - esewa merchant registration
 - khalti payment gateway integration
@@ -12,10 +16,6 @@ tags:
 - khalti
 - merchant
 - payment-gateway
-niche: fintech
-sources:
-- https://merchant.esewa.com.np
-- https://admin.khalti.com
 summary:
 - problem: Merchant application rejected
   cause: Incomplete business documents
@@ -26,11 +26,11 @@ summary:
 - problem: Payment success not reaching your site
   cause: Webhook/callback URL misconfigured
   fix: Verify callback URL and signature verification code
-publishedAt: '2026-08-01T13:54:01.000Z'
-lastVerified: '2026-08-06T13:54:01.000Z'
-confidence: kb
-related: [esewa-kyc-verification-error, khalti-wallet-topup-error]
-trendingScore: 60.0
+sources:
+- https://merchant.esewa.com.np
+- https://admin.khalti.com
+related: []
+trendingScore: 50.0
 ---
 
 ## Quick Answers
