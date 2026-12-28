@@ -1,8 +1,8 @@
 ---
 title: Free .com.np Domain Registration — Complete Step-by-Step (2026)
 description: 'Register a free .com.np domain in Nepal: create a register.com.np account, upload citizenship, set nameservers, and avoid the top 3 rejection reasons.'
-publishedAt: '2026-12-25T13:02:56.030Z'
-lastVerified: '2026-12-25T13:02:56.030Z'
+publishedAt: '2026-12-28T04:41:24.614Z'
+lastVerified: '2026-12-28T04:41:24.614Z'
 confidence: kb
 niche: fintech
 keywords:
@@ -30,7 +30,7 @@ summary:
 sources:
 - https://register.com.np
 - https://www.mercantile.com.np
-related: []
+related: [esewa-kyc-verification-error]
 trendingScore: 50.0
 ---
 

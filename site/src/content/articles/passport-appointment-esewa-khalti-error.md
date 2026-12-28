@@ -1,8 +1,8 @@
 ---
 title: Passport Appointment Payment Error (eSewa/Khalti) — Fixes (2026)
 description: DoIA passport portal payment failing with eSewa or Khalti? Fix token expiry, card issues, browser errors, and complete your passport appointment payment.
-publishedAt: '2026-12-27T21:54:35.132Z'
-lastVerified: '2026-12-27T21:54:35.132Z'
+publishedAt: '2026-12-28T04:41:24.614Z'
+lastVerified: '2026-12-28T04:41:24.614Z'
 confidence: kb
 niche: e-gov
 keywords:
