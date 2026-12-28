@@ -1,8 +1,8 @@
 ---
 title: Phone Not Charging — Quick Fixes Before You Visit a Repair Shop (2026)
 description: 'Phone not charging? Try these safe fixes first: clean the port, check the cable, force restart, and test with a different charger before paying for repairs.'
-publishedAt: '2026-12-27T21:54:35.132Z'
-lastVerified: '2026-12-27T21:54:35.132Z'
+publishedAt: '2026-12-28T15:32:56.605Z'
+lastVerified: '2026-12-28T15:32:56.605Z'
 confidence: kb
 niche: general
 keywords:
