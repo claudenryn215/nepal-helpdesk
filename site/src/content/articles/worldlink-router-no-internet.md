@@ -1,8 +1,8 @@
 ---
 title: WorldLink Router No Internet Light — 7 Fixes That Work (2026)
 description: Your WorldLink router shows no internet light? Try these verified fixes — power cycle, fiber check, router login at 192.168.1.1, DNS change, and calling WorldLink support at 01-5970050.
-publishedAt: '2027-01-01T23:16:40.607Z'
-lastVerified: '2027-01-01T23:16:40.607Z'
+publishedAt: '2027-01-02T04:47:34.749Z'
+lastVerified: '2027-01-02T04:47:34.749Z'
 confidence: kb
 niche: isp
 keywords:
